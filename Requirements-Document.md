@@ -32,7 +32,7 @@ FDS Online is the premier FDS community solution with a RESTful API for FDS user
 **Key Features**
 <table style="width:100%">
   <tr>
-    <td><b>Requirement#</b></td>
+    <td><b>Requirement #</b></td>
     <td><b>Ranking</b></td>
     <td><b>Requirement</b></td>
   </tr>
